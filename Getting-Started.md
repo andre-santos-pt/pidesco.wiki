@@ -29,3 +29,10 @@ As a first step you should fetch the Pidesco components from this repository. Ea
 5 Develop a class that implements [pt.iscte.pidesco.extensibility.PidescoView](https://github.com/andre-santos-pt/pidesco/blob/master/pt.iscte.pidesco/src/pt/iscte/pidesco/extensibility/PidescoView.java) and set the extension parameter accordingly. You can optionally define an icon for the view.
 
 ![](https://cloud.githubusercontent.com/assets/11671748/10883856/9254c862-816c-11e5-8451-587eb242ce72.png)
+
+## Test the plugin
+Create a Run Configuration in Eclipse and launch.
+
+![](https://cloud.githubusercontent.com/assets/11671748/10884192/84670484-816e-11e5-93ca-124e500b64b2.png)
+
+![](https://cloud.githubusercontent.com/assets/11671748/10884194/87b94ade-816e-11e5-8801-75db8d160820.png)
