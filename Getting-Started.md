@@ -10,7 +10,7 @@ As a first step you should fetch the Pidesco components from this repository. Ea
 ## Write the plugin
 1 Create new Plug-in project in Eclipse
 
-![](https://cloud.githubusercontent.com/assets/11671748/10883835/787ba618-816c-11e5-9568-f542ef36c233.png)
+![](https://user-images.githubusercontent.com/11671748/48361556-a9536600-e699-11e8-86c4-f0dbb1f81871.png)
 
 2 Add dependencies in MANIFEST.MF view (Dependencies tab)
 
