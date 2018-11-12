@@ -33,6 +33,6 @@ As a first step you should fetch the Pidesco components from this repository. Ea
 ## Test the plugin
 Create a Run Configuration in Eclipse and launch.
 
-![](https://cloud.githubusercontent.com/assets/11671748/10884192/84670484-816e-11e5-93ca-124e500b64b2.png)
+![](https://user-images.githubusercontent.com/11671748/48362172-f421ad80-e69a-11e8-8cb2-9491a98839a4.png)
 
-![](https://cloud.githubusercontent.com/assets/11671748/10884194/87b94ade-816e-11e5-8801-75db8d160820.png)
+![](https://user-images.githubusercontent.com/11671748/48362181-f97ef800-e69a-11e8-94dd-870e2532f43a.png)
