@@ -13,6 +13,10 @@ Edit the Extension Point schema.
 
 Edit the Extension Point schema definition.
 
+1. Create an element type ("item" in the example).
+
+2. Create a sequence at the "extension" element, holding your element type (drag it to the sequence).
+
 ![](https://cloud.githubusercontent.com/assets/11671748/11444748/42cbc9a6-951e-11e5-9db2-bb5a74b5d301.png)
 
 
